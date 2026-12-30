@@ -2,27 +2,27 @@
 class Dari < Formula
   desc "CLI for DariChat and DariWiki"
   homepage "https://darichat.com/"
-  version "0.9.6"
+  version "0.9.7"
 
   on_macos do
     on_arm do
-      url "https://darichat.com/api/file/download/dari-0.9.6-darwin-arm64"
-      sha256 "8ab0d156c46844f7319da96fd49e239d85892a9a9eb61be34aa2bf5f749b492b"
+      url "https://darichat.com/api/file/download/dari-0.9.7-darwin-arm64"
+      sha256 "ec932877de55712e880c789d5ae81831f0ab6b3e14f5bccd8cc932ce2c844b3e"
     end
     on_intel do
-      url "https://darichat.com/api/file/download/dari-0.9.6-darwin-amd64"
-      sha256 "f92cf900310d8f698fdf562fe368169a06c5a494df6322e544ebd570d80596c6"
+      url "https://darichat.com/api/file/download/dari-0.9.7-darwin-amd64"
+      sha256 "36add3626cb048104d809346755b6a2a062eb20a926425c26db9789cb10119bc"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://darichat.com/api/file/download/dari-0.9.6-linux-arm64"
-      sha256 "37790d553e790cbcc3d7d8c18555a858aa1918878db52402e7383f93f226e5b8"
+      url "https://darichat.com/api/file/download/dari-0.9.7-linux-arm64"
+      sha256 "cea638d18fe8693b7269a4295002f502f519f6746bc92a2297bcbe5727d8176a"
     end
     on_intel do
-      url "https://darichat.com/api/file/download/dari-0.9.6-linux-amd64"
-      sha256 "23603fd28ddbc65a0a72ece18120e4f81283a99e8bc94ed2e73eeec6fdf4ae48"
+      url "https://darichat.com/api/file/download/dari-0.9.7-linux-amd64"
+      sha256 "52686aab2794cec4b8d9376d315645e1311e1cb55de2dc0d7004758dea907b01"
     end
   end
 
